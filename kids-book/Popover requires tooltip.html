@@ -81,7 +81,8 @@ html, body, body#bd {
     background-size: cover !important;
     box-shadow: inset 140px 0 120px -40px rgba(15, 58, 102, 0.85), inset -140px 0 120px -40px rgba(15, 58, 102, 0.85) !important;
 }
-#ja-mainnav, #ja-mainnav .main {
+#ja-mainnav { background: transparent !important; border: none !important; }
+#ja-mainnav .main {
     background: linear-gradient(to bottom, #1a5288 0%, #0d3154 100%) !important;
     border-bottom: 2px solid #2b74b8 !important;
 }
@@ -90,9 +91,7 @@ html, body, body#bd {
 #ja-cssmenu > li > a {
     color: #ffffff !important;
     font-weight: bold !important;
-    font-size: 11px !important;
-    text-transform: uppercase !important;
-    padding: 10px 14px !important;
+    font-size: 10px !important; text-transform: uppercase !important; padding: 6px 11px !important; line-height: 1.2 !important;
     display: block !important;
     text-decoration: none !important;
 }
@@ -124,7 +123,8 @@ a:hover { color: #092747 !important; }
     width: 100% !important; height: 415px !important;
 }
 .ja-slide-item img { width: 100% !important; height: 415px !important; object-fit: cover !important; display: block !important; }
-#ja-footer, #ja-footer .main, #ja-botsl, #ja-botsl .main {
+#ja-footer, #ja-botsl { background: transparent !important; border: none !important; }
+#ja-footer .main, #ja-botsl .main {
     background: linear-gradient(to bottom, #16497a 0%, #0b2b4a 100%) !important;
     border-top: 2px solid #2b74b8 !important;
     color: #d8e6f3 !important;
@@ -2767,6 +2767,7 @@ a:hover { color: #092747 !important; }
     </footer>
   </body>
 </html>
+
 
 
 
